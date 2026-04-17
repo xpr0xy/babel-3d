@@ -1,43 +1,47 @@
 <!DOCTYPE html>
-<html lang=en>
+<html lang="en">
 <head>
-  <meta charset=UTF-8 />
-  <meta name=viewport content=width=device-width, initial-scale=1.0 />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Library of Babel</title>
-  <link rel=preconnect href=https://fonts.googleapis.com>
-  <link rel=preconnect href=https://fonts.gstatic.com crossorigin>
-  <link href=https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap rel=stylesheet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  </style>
+  <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
-  <div id=canvas-wrap>
-    <canvas id=canvas></canvas>
+  <div id="canvas-wrap">
+    <canvas id="canvas"></canvas>
   </div>
 
-  <div id=overlay>
-    <h1 id=overlay-title>THE LIBRARY OF BABEL</h1>
-    <p id=overlay-sub>Jorge Luis Borges · Interactive 3D</p>
-    <div id=search-panel>
-      <span class=search-label>Enter any word or phrase</span>
-      <div class=search-row>
-        <input id=search-input type=text placeholder=infinity... autocomplete=off spellcheck=false />
-        <button id=search-btn>Enter</button>
+  <div id="overlay">
+    <h1 id="overlay-title">Library of Babel</h1>
+    <p id="overlay-sub">An infinite repository of all possible books</p>
+    <div id="search-panel">
+      <p class="search-label">Enter any query to locate its book</p>
+      <div class="search-row">
+        <input id="search-input" type="text" placeholder="thought, memory, origin..." autocomplete="off" spellcheck="false" />
+        <button id="search-btn">Search</button>
       </div>
+      <p id="hint">Click canvas to explore &nbsp;|&nbsp; <kbd>ESC</kbd> to return</p>
     </div>
-    <p id=hint>Click anywhere to explore &nbsp;·&nbsp; <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move &nbsp;·&nbsp; <kbd>Space</kbd> up &nbsp;·&nbsp; <kbd>Shift</kbd> down &nbsp;·&nbsp; <kbd>Esc</kbd> menu</p>
   </div>
 
-  <div id=crosshair></div>
+  <div id="crosshair"></div>
 
-  <div id=book-display>
-    <div class=book-header>
-      <span id=book-title class=book-header-title>Hex 0 · Wall 0 · Book 0</span>
-      <button id=close-book>✕</button>
+  <div id="book-display">
+    <div class="book-header">
+      <span class="book-header-title" id="book-title">—</span>
+      <button id="close-book">✕</button>
     </div>
-    <pre id=book-content></pre>
+    <div id="book-content"></div>
   </div>
 
-  <div id=hud>WASD <span>·</span> SPACE up <span>·</span> SHIFT down <span>·</span> ESC menu</div>
+  <div id="hud">HEX <span>0</span> &nbsp;|&nbsp; WALL <span>0</span> &nbsp;|&nbsp; BOOK <span>0</span></div>
 
-  <script type=module src=/src/main.js></script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
